@@ -1,0 +1,17 @@
+{
+  "latitude": 22.5726,
+  "longitude": 88.3639,
+  "timezone": "UTC",
+  "hourly": {
+    "time": [
+      "2026-03-28T00:00:00Z",
+      "2026-03-28T01:00:00Z",
+      "2026-03-28T02:00:00Z",
+      "2026-03-29T00:00:00Z"
+    ],
+    "temperature_2m": [29.1, 28.4, 27.9, 30.2],
+    "apparent_temperature": [32.0, 31.0, 30.2, 33.5],
+    "relative_humidity_2m": [72, 74, 77, 69],
+    "precipitation": [0.0, 0.2, 0.0, 0.0]
+  }
+}

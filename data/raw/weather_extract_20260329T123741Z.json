@@ -1,0 +1,52 @@
+{
+  "extracted_at": "2026-03-29T12:37:41.842433+00:00",
+  "incremental": false,
+  "last_run_at": null,
+  "record_count": 4,
+  "records": [
+    {
+      "location_name": "Kolkata",
+      "latitude": 22.5726,
+      "longitude": 88.3639,
+      "observed_at": "2026-03-28T00:00:00+00:00",
+      "temperature_c": 29.1,
+      "apparent_temperature_c": 32.0,
+      "relative_humidity": 72,
+      "precipitation_mm": 0.0,
+      "source_updated_at": "2026-03-28T00:00:00+00:00"
+    },
+    {
+      "location_name": "Kolkata",
+      "latitude": 22.5726,
+      "longitude": 88.3639,
+      "observed_at": "2026-03-28T01:00:00+00:00",
+      "temperature_c": 28.4,
+      "apparent_temperature_c": 31.0,
+      "relative_humidity": 74,
+      "precipitation_mm": 0.2,
+      "source_updated_at": "2026-03-28T01:00:00+00:00"
+    },
+    {
+      "location_name": "Kolkata",
+      "latitude": 22.5726,
+      "longitude": 88.3639,
+      "observed_at": "2026-03-28T02:00:00+00:00",
+      "temperature_c": 27.9,
+      "apparent_temperature_c": 30.2,
+      "relative_humidity": 77,
+      "precipitation_mm": 0.0,
+      "source_updated_at": "2026-03-28T02:00:00+00:00"
+    },
+    {
+      "location_name": "Kolkata",
+      "latitude": 22.5726,
+      "longitude": 88.3639,
+      "observed_at": "2026-03-29T00:00:00+00:00",
+      "temperature_c": 30.2,
+      "apparent_temperature_c": 33.5,
+      "relative_humidity": 69,
+      "precipitation_mm": 0.0,
+      "source_updated_at": "2026-03-29T00:00:00+00:00"
+    }
+  ]
+}

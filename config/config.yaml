@@ -1,0 +1,30 @@
+project_name: etl-airflow-pipeline
+
+source:
+  mode: sample
+  location_name: Kolkata
+  latitude: 22.5726
+  longitude: 88.3639
+  timezone: UTC
+  api_url: https://api.open-meteo.com/v1/forecast
+  sample_file: data/raw/weather_source_sample.json
+
+validation:
+  required_columns:
+    - location_name
+    - observed_at
+    - temperature_c
+    - source_updated_at
+  unique_key:
+    - location_name
+    - observed_at
+
+load:
+  table_name: weather_readings
+  batch_size: 500
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  state_file: data/processed/pipeline_state.json
+  log_file: logs/pipeline.log
